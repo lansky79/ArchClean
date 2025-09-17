@@ -1,0 +1,622 @@
+2025-06-25 23:35:52,819 - INFO - 应用程序启动
+2025-06-26 00:26:27,181 - INFO - 应用程序启动
+2025-06-26 00:31:28,794 - INFO - 应用程序启动
+2025-06-26 00:31:29,172 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 00:31:44,162 - ERROR - OCR功能需要pytesseract库，但未找到该库
+2025-06-26 00:32:01,462 - ERROR - OCR功能需要pytesseract库，但未找到该库
+2025-06-26 00:35:50,487 - INFO - 应用程序启动
+2025-06-26 00:35:50,764 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 00:35:54,865 - ERROR - OCR功能需要pytesseract库，但未找到该库
+2025-06-26 00:36:11,954 - ERROR - OCR功能需要pytesseract库，但未找到该库
+2025-06-26 00:40:25,696 - INFO - 应用程序启动
+2025-06-26 00:40:26,046 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 00:40:28,625 - INFO - 打开OCR文字识别对话框
+2025-06-26 00:40:28,643 - INFO - 打开OCR文字识别对话框
+2025-06-26 00:40:40,938 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-1.jpg
+2025-06-26 00:40:44,531 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 00:40:47,971 - INFO - OCR识别完成，识别文本长度: 115
+2025-06-26 00:42:48,802 - INFO - 打开OCR文字识别对话框
+2025-06-26 00:42:48,802 - INFO - 打开OCR文字识别对话框
+2025-06-26 00:42:53,353 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3_fixed.jpg
+2025-06-26 00:42:55,501 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 00:42:57,892 - INFO - OCR识别完成，识别文本长度: 445
+2025-06-26 10:27:04,329 - INFO - 应用程序启动
+2025-06-26 10:27:05,068 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 10:27:21,424 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:27:21,424 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:27:28,571 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3_fixed_fixed.jpg
+2025-06-26 10:27:29,960 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:27:32,382 - INFO - OCR识别完成，识别文本长度: 394
+2025-06-26 10:29:40,736 - INFO - 应用程序启动
+2025-06-26 10:29:41,086 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 10:29:50,486 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:29:50,486 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:29:56,173 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-4_fixed_fixed.jpg
+2025-06-26 10:29:57,572 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:29:59,273 - INFO - OCR识别完成，识别文本长度: 297
+2025-06-26 10:31:11,745 - INFO - 应用程序启动
+2025-06-26 10:31:12,040 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 10:31:16,741 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:31:16,743 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:31:24,657 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-4.jpg
+2025-06-26 10:31:25,689 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:31:25,932 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:31:27,418 - INFO - OCR识别完成，识别文本长度: 278
+2025-06-26 10:47:51,670 - INFO - 应用程序启动
+2025-06-26 10:47:52,324 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 10:48:24,512 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:48:24,524 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:48:36,503 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-4.jpg
+2025-06-26 10:48:37,992 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:48:38,248 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:48:40,625 - INFO - OCR识别完成，识别文本长度: 320
+2025-06-26 10:48:48,710 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:48:48,927 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:48:51,397 - INFO - OCR识别完成，识别文本长度: 320
+2025-06-26 10:48:54,764 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-1_fixed.jpg
+2025-06-26 10:48:55,779 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:48:55,985 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:48:57,502 - INFO - OCR识别完成，识别文本长度: 68
+2025-06-26 10:49:01,632 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:01,860 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:49:03,636 - INFO - OCR识别完成，识别文本长度: 68
+2025-06-26 10:49:07,817 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3_fixed_fixed.jpg
+2025-06-26 10:49:08,587 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:08,832 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:49:11,500 - INFO - OCR识别完成，识别文本长度: 518
+2025-06-26 10:49:19,306 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:19,516 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:49:22,147 - INFO - OCR识别完成，识别文本长度: 518
+2025-06-26 10:49:27,778 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3.jpg
+2025-06-26 10:49:28,819 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:29,019 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:49:31,498 - INFO - OCR识别完成，识别文本长度: 393
+2025-06-26 10:49:33,738 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:33,959 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:49:36,441 - INFO - OCR识别完成，识别文本长度: 393
+2025-06-26 10:49:58,149 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 210258.png
+2025-06-26 10:49:59,582 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:49:59,782 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:50:00,567 - INFO - OCR识别完成，识别文本长度: 88
+2025-06-26 10:50:12,631 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 202526.png
+2025-06-26 10:50:13,551 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:50:13,772 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:50:14,752 - INFO - OCR识别完成，识别文本长度: 131
+2025-06-26 10:51:06,348 - INFO - 应用程序启动
+2025-06-26 10:51:06,664 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 10:51:08,598 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:51:08,603 - INFO - 打开OCR文字识别对话框
+2025-06-26 10:51:15,141 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/black_border_fixed_fixed.jpg
+2025-06-26 10:51:15,911 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:51:16,159 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:51:16,504 - INFO - OCR识别完成，识别文本长度: 0
+2025-06-26 10:51:31,000 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 201828.png
+2025-06-26 10:51:32,272 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:51:32,474 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:51:32,992 - INFO - OCR识别完成，识别文本长度: 25
+2025-06-26 10:51:39,638 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 202239.png
+2025-06-26 10:51:40,578 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 10:51:40,788 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 10:51:41,327 - INFO - OCR识别完成，识别文本长度: 18
+2025-06-26 10:52:21,185 - INFO - 应用程序启动
+2025-06-26 10:52:21,463 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 11:04:35,015 - INFO - 应用程序启动
+2025-06-26 11:04:35,334 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 11:04:39,015 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:04:39,031 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:04:54,066 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-1.jpg
+2025-06-26 11:04:55,515 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 手写体模式
+2025-06-26 11:04:55,779 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:04:57,547 - INFO - OCR识别完成，识别文本长度: 137
+2025-06-26 11:05:05,899 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3_fixed_fixed.jpg
+2025-06-26 11:05:07,003 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 手写体模式
+2025-06-26 11:05:07,262 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:05:10,540 - INFO - OCR识别完成，识别文本长度: 320
+2025-06-26 11:05:20,305 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 11:05:20,545 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:05:23,803 - INFO - OCR识别完成，识别文本长度: 518
+2025-06-26 11:05:53,175 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-4_fixed_fixed.jpg
+2025-06-26 11:05:54,494 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 11:05:54,757 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:05:57,883 - INFO - OCR识别完成，识别文本长度: 270
+2025-06-26 11:06:06,160 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 手写体模式
+2025-06-26 11:06:06,402 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:06:09,493 - INFO - OCR识别完成，识别文本长度: 223
+2025-06-26 11:15:03,727 - INFO - 应用程序启动
+2025-06-26 11:15:04,202 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 11:15:08,351 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:19:28,857 - INFO - 应用程序启动
+2025-06-26 11:19:29,295 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 11:19:32,194 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:19:35,062 - ERROR - 打开OCR对话框出错: EOL while scanning string literal (__init__.py, line 4)
+2025-06-26 11:20:38,019 - INFO - 应用程序启动
+2025-06-26 11:20:38,457 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 11:20:41,423 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:20:41,446 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:20:53,055 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3_fixed_fixed.jpg
+2025-06-26 11:20:54,403 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 11:20:54,813 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:20:58,700 - INFO - OCR识别完成，识别文本长度: 518
+2025-06-26 11:21:18,912 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 202311.png
+2025-06-26 11:21:19,570 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 11:21:20,224 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:21:21,975 - INFO - OCR识别完成，识别文本长度: 137
+2025-06-26 11:47:12,600 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:47:12,606 - INFO - 打开OCR文字识别对话框
+2025-06-26 11:47:17,644 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 210258.png
+2025-06-26 11:47:18,621 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 11:47:18,847 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 11:47:19,681 - INFO - OCR识别完成，识别文本长度: 88
+2025-06-26 11:48:01,526 - INFO - 应用程序启动
+2025-06-26 11:48:01,829 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 12:00:42,966 - INFO - 应用程序启动
+2025-06-26 12:00:43,271 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 12:03:42,367 - INFO - 应用程序启动
+2025-06-26 12:03:42,689 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 12:03:46,763 - INFO - 打开OCR文字识别对话框
+2025-06-26 12:03:46,764 - INFO - 打开OCR文字识别对话框
+2025-06-26 12:03:54,647 - INFO - 打开OCR文字识别对话框
+2025-06-26 12:03:54,655 - INFO - 打开OCR文字识别对话框
+2025-06-26 13:49:45,145 - INFO - 应用程序启动
+2025-06-26 13:49:45,566 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 16:12:37,294 - INFO - 应用程序启动
+2025-06-26 16:12:37,856 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 17:07:17,661 - INFO - 应用程序启动
+2025-06-26 17:07:18,081 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 17:07:21,634 - INFO - 应用程序启动
+2025-06-26 17:07:21,928 - INFO - 应用程序初始化完成，操作系统: Windows 10.0.26100
+2025-06-26 17:18:13,043 - INFO - 批量处理 - 选择输入目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:18:15,203 - INFO - 批量处理 - 选择输出目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:18:15,203 - INFO - 批量处理 - 找到 44 个图像文件
+2025-06-26 17:18:15,237 - INFO - 批量处理 - 开始处理图像
+2025-06-26 17:18:15,974 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed.jpg
+2025-06-26 17:18:15,974 - INFO - 批量处理 - 图像存在问题: 1-1-1.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:16,886 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed.jpg
+2025-06-26 17:18:16,886 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:18:17,682 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed.jpg
+2025-06-26 17:18:17,685 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:18,852 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed.jpg
+2025-06-26 17:18:18,853 - INFO - 批量处理 - 图像存在问题: 1-1-2.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:20,121 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed.jpg
+2025-06-26 17:18:20,122 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:21,395 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed.jpg
+2025-06-26 17:18:21,396 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:22,387 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed.jpg
+2025-06-26 17:18:22,388 - INFO - 批量处理 - 图像存在问题: 1-1-3.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:23,447 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed.jpg
+2025-06-26 17:18:23,448 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:24,457 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed.jpg
+2025-06-26 17:18:24,458 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:25,662 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed.jpg
+2025-06-26 17:18:25,663 - INFO - 批量处理 - 图像存在问题: 1-1-4.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:27,335 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed.jpg
+2025-06-26 17:18:27,336 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:28,603 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed.jpg
+2025-06-26 17:18:28,604 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:18:28,656 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed.jpg
+2025-06-26 17:18:28,658 - INFO - 批量处理 - 图像存在问题: black.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:28,745 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed.jpg
+2025-06-26 17:18:28,747 - INFO - 批量处理 - 图像存在问题: black_border.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:28,851 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed.jpg
+2025-06-26 17:18:28,852 - INFO - 批量处理 - 图像存在问题: black_border_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:28,976 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed.jpg
+2025-06-26 17:18:28,977 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,041 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed.jpg
+2025-06-26 17:18:29,042 - INFO - 批量处理 - 图像存在问题: black_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,108 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed.jpg
+2025-06-26 17:18:29,109 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,224 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed.jpg
+2025-06-26 17:18:29,226 - INFO - 批量处理 - 图像存在问题: low_contrast.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,354 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed.jpg
+2025-06-26 17:18:29,355 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,505 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed.jpg
+2025-06-26 17:18:29,506 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,731 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:18:29,732 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,824 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed.jpg
+2025-06-26 17:18:29,826 - INFO - 批量处理 - 图像存在问题: normal_text.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:29,950 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed.jpg
+2025-06-26 17:18:29,951 - INFO - 批量处理 - 图像存在问题: normal_text_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,084 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed.jpg
+2025-06-26 17:18:30,087 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,225 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed.jpg
+2025-06-26 17:18:30,227 - INFO - 批量处理 - 图像存在问题: skewed.jpg, 问题类型: skew, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,374 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed.jpg
+2025-06-26 17:18:30,375 - INFO - 批量处理 - 图像存在问题: skewed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,522 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed.jpg
+2025-06-26 17:18:30,523 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,667 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:18:30,668 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,747 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed.jpg
+2025-06-26 17:18:30,748 - INFO - 批量处理 - 图像存在问题: white.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,861 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed.jpg
+2025-06-26 17:18:30,862 - INFO - 批量处理 - 图像存在问题: white_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:30,963 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed.jpg
+2025-06-26 17:18:30,964 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:18:31,521 - INFO - 批量处理完成 - 总计: 44, 成功: 44, 失败: 0, 有问题: 32, 已修复: 32
+2025-06-26 17:23:15,525 - INFO - 批量处理 - 选择输入目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:23:17,285 - INFO - 批量处理 - 选择输出目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:23:17,285 - INFO - 批量处理 - 找到 54 个图像文件
+2025-06-26 17:23:17,331 - INFO - 批量处理 - 开始处理图像
+2025-06-26 17:23:17,939 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed.jpg
+2025-06-26 17:23:17,939 - INFO - 批量处理 - 图像存在问题: 1-1-1.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:18,703 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed.jpg
+2025-06-26 17:23:18,703 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:23:19,375 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed.jpg
+2025-06-26 17:23:19,376 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:20,224 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:20,226 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:21,281 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed.jpg
+2025-06-26 17:23:21,282 - INFO - 批量处理 - 图像存在问题: 1-1-2.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:22,564 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed.jpg
+2025-06-26 17:23:22,565 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:23,710 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed.jpg
+2025-06-26 17:23:23,710 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:24,884 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:24,885 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:25,781 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed.jpg
+2025-06-26 17:23:25,782 - INFO - 批量处理 - 图像存在问题: 1-1-3.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:26,820 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed.jpg
+2025-06-26 17:23:26,821 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:27,742 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed.jpg
+2025-06-26 17:23:27,743 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:28,704 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:28,706 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:29,581 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed.jpg
+2025-06-26 17:23:29,582 - INFO - 批量处理 - 图像存在问题: 1-1-4.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:30,702 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed.jpg
+2025-06-26 17:23:30,704 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:31,737 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed.jpg
+2025-06-26 17:23:31,738 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:32,835 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:32,837 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:23:32,872 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed.jpg
+2025-06-26 17:23:32,873 - INFO - 批量处理 - 图像存在问题: black.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:32,939 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed.jpg
+2025-06-26 17:23:32,941 - INFO - 批量处理 - 图像存在问题: black_border.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,016 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed.jpg
+2025-06-26 17:23:33,016 - INFO - 批量处理 - 图像存在问题: black_border_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,111 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,112 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,191 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,192 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,226 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed.jpg
+2025-06-26 17:23:33,229 - INFO - 批量处理 - 图像存在问题: black_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,257 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,258 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,287 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,290 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,350 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed.jpg
+2025-06-26 17:23:33,351 - INFO - 批量处理 - 图像存在问题: low_contrast.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,427 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed.jpg
+2025-06-26 17:23:33,428 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,548 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,549 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,686 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,687 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:33,880 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:33,881 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:23:33,943 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed.jpg
+2025-06-26 17:23:33,944 - INFO - 批量处理 - 图像存在问题: normal_text.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,016 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed.jpg
+2025-06-26 17:23:34,017 - INFO - 批量处理 - 图像存在问题: normal_text_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,092 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed.jpg
+2025-06-26 17:23:34,094 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,177 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:34,178 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,270 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed.jpg
+2025-06-26 17:23:34,271 - INFO - 批量处理 - 图像存在问题: skewed.jpg, 问题类型: skew, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,375 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed.jpg
+2025-06-26 17:23:34,375 - INFO - 批量处理 - 图像存在问题: skewed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,482 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:34,482 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,593 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:34,594 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,714 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:34,715 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,781 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed.jpg
+2025-06-26 17:23:34,782 - INFO - 批量处理 - 图像存在问题: white.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:34,872 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed.jpg
+2025-06-26 17:23:34,875 - INFO - 批量处理 - 图像存在问题: white_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:35,021 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed.jpg
+2025-06-26 17:23:35,021 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:35,099 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:23:35,100 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:23:35,628 - INFO - 批量处理完成 - 总计: 54, 成功: 54, 失败: 0, 有问题: 42, 已修复: 42
+2025-06-26 17:27:32,711 - INFO - 批量处理 - 选择输入目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:27:34,511 - INFO - 批量处理 - 选择输出目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:27:34,511 - INFO - 批量处理 - 找到 68 个图像文件
+2025-06-26 17:27:34,550 - INFO - 批量处理 - 开始处理图像
+2025-06-26 17:27:35,145 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed.jpg
+2025-06-26 17:27:35,145 - INFO - 批量处理 - 图像存在问题: 1-1-1.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:35,909 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_2 _fixed.jpg
+2025-06-26 17:27:35,909 - INFO - 批量处理 - 图像存在问题: 1-1-1_2 .jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:27:36,599 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_2 _fixed_fixed.jpg
+2025-06-26 17:27:36,600 - INFO - 批量处理 - 图像存在问题: 1-1-1_2 _fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:37,389 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_3_fixed.jpg
+2025-06-26 17:27:37,390 - INFO - 批量处理 - 图像存在问题: 1-1-1_3.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:27:38,221 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_3_fixed_fixed.jpg
+2025-06-26 17:27:38,222 - INFO - 批量处理 - 图像存在问题: 1-1-1_3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:39,136 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed.jpg
+2025-06-26 17:27:39,137 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:27:39,928 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed.jpg
+2025-06-26 17:27:39,929 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:40,875 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:40,876 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:41,598 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:41,599 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:42,701 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed.jpg
+2025-06-26 17:27:42,702 - INFO - 批量处理 - 图像存在问题: 1-1-2.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:43,925 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed.jpg
+2025-06-26 17:27:43,926 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:45,102 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed.jpg
+2025-06-26 17:27:45,103 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:46,258 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:46,259 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:47,368 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:47,369 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast
+2025-06-26 17:27:48,288 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed.jpg
+2025-06-26 17:27:48,289 - INFO - 批量处理 - 图像存在问题: 1-1-3.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:49,307 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed.jpg
+2025-06-26 17:27:49,308 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:50,266 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed.jpg
+2025-06-26 17:27:50,267 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:51,271 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:51,272 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:52,271 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:52,272 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:53,215 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed.jpg
+2025-06-26 17:27:53,215 - INFO - 批量处理 - 图像存在问题: 1-1-4.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:54,296 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed.jpg
+2025-06-26 17:27:54,297 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:55,317 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed.jpg
+2025-06-26 17:27:55,318 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:56,371 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:56,372 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:57,431 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,432 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:27:57,470 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed.jpg
+2025-06-26 17:27:57,470 - INFO - 批量处理 - 图像存在问题: black.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,542 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed.jpg
+2025-06-26 17:27:57,543 - INFO - 批量处理 - 图像存在问题: black_border.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,614 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed.jpg
+2025-06-26 17:27:57,615 - INFO - 批量处理 - 图像存在问题: black_border_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,688 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,688 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,766 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,767 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,854 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,855 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,886 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed.jpg
+2025-06-26 17:27:57,887 - INFO - 批量处理 - 图像存在问题: black_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,917 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,918 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,949 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,951 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:57,985 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:57,985 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:58,074 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed.jpg
+2025-06-26 17:27:58,076 - INFO - 批量处理 - 图像存在问题: low_contrast.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:58,183 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed.jpg
+2025-06-26 17:27:58,184 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:58,314 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed.jpg
+2025-06-26 17:27:58,314 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:58,488 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:58,489 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:58,832 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:58,833 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:27:59,189 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:59,190 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:27:59,280 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed.jpg
+2025-06-26 17:27:59,281 - INFO - 批量处理 - 图像存在问题: normal_text.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,399 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed.jpg
+2025-06-26 17:27:59,400 - INFO - 批量处理 - 图像存在问题: normal_text_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,489 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed.jpg
+2025-06-26 17:27:59,490 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,602 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:59,603 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,703 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:27:59,704 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,829 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed.jpg
+2025-06-26 17:27:59,830 - INFO - 批量处理 - 图像存在问题: skewed.jpg, 问题类型: skew, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:27:59,970 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed.jpg
+2025-06-26 17:27:59,970 - INFO - 批量处理 - 图像存在问题: skewed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,134 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,135 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,258 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,259 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,403 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,404 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,571 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,572 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,649 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed.jpg
+2025-06-26 17:28:00,650 - INFO - 批量处理 - 图像存在问题: white.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,736 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed.jpg
+2025-06-26 17:28:00,738 - INFO - 批量处理 - 图像存在问题: white_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,824 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,827 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:00,931 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:00,932 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:01,055 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:28:01,056 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:28:01,641 - INFO - 批量处理完成 - 总计: 68, 成功: 68, 失败: 0, 有问题: 56, 已修复: 56
+2025-06-26 17:54:14,189 - INFO - 批量处理 - 选择输入目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:54:16,004 - INFO - 批量处理 - 选择输出目录: C:/Users/franc/Projects/ArchClean/test_images
+2025-06-26 17:54:16,018 - INFO - 批量处理 - 找到 80 个图像文件
+2025-06-26 17:54:16,043 - INFO - 批量处理 - 开始处理图像
+2025-06-26 17:54:16,472 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed.jpg
+2025-06-26 17:54:16,481 - INFO - 批量处理 - 图像存在问题: 1-1-1.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:16,993 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_2 _fixed.jpg
+2025-06-26 17:54:16,993 - INFO - 批量处理 - 图像存在问题: 1-1-1_2 .jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:54:17,455 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_2 _fixed_fixed.jpg
+2025-06-26 17:54:17,456 - INFO - 批量处理 - 图像存在问题: 1-1-1_2 _fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:18,060 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_2 _fixed_fixed_fixed.jpg
+2025-06-26 17:54:18,060 - INFO - 批量处理 - 图像存在问题: 1-1-1_2 _fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:18,598 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_3_fixed.jpg
+2025-06-26 17:54:18,599 - INFO - 批量处理 - 图像存在问题: 1-1-1_3.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:54:19,147 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_3_fixed_fixed.jpg
+2025-06-26 17:54:19,148 - INFO - 批量处理 - 图像存在问题: 1-1-1_3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:19,757 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_3_fixed_fixed_fixed.jpg
+2025-06-26 17:54:19,758 - INFO - 批量处理 - 图像存在问题: 1-1-1_3_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:20,323 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed.jpg
+2025-06-26 17:54:20,323 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed.jpg, 问题类型: skew, low_contrast, low_sharpness
+2025-06-26 17:54:20,823 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed.jpg
+2025-06-26 17:54:20,824 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:21,457 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:21,457 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:21,947 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:21,948 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:22,438 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-1_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:22,438 - INFO - 批量处理 - 图像存在问题: 1-1-1_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:23,192 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed.jpg
+2025-06-26 17:54:23,193 - INFO - 批量处理 - 图像存在问题: 1-1-2.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:23,997 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed.jpg
+2025-06-26 17:54:23,998 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:24,843 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed.jpg
+2025-06-26 17:54:24,843 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:25,762 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:25,762 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:26,549 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:26,550 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast
+2025-06-26 17:54:27,487 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-2_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:27,487 - INFO - 批量处理 - 图像存在问题: 1-1-2_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast
+2025-06-26 17:54:28,200 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed.jpg
+2025-06-26 17:54:28,200 - INFO - 批量处理 - 图像存在问题: 1-1-3.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:29,150 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed.jpg
+2025-06-26 17:54:29,150 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:30,133 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed.jpg
+2025-06-26 17:54:30,133 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:31,116 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:31,116 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:31,983 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:31,983 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:32,667 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-3_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:32,667 - INFO - 批量处理 - 图像存在问题: 1-1-3_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast
+2025-06-26 17:54:33,276 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed.jpg
+2025-06-26 17:54:33,276 - INFO - 批量处理 - 图像存在问题: 1-1-4.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:34,032 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed.jpg
+2025-06-26 17:54:34,032 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:34,717 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed.jpg
+2025-06-26 17:54:34,717 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:35,384 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:35,384 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:36,150 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:36,150 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast, low_sharpness
+2025-06-26 17:54:37,037 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\1-1-4_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,038 - INFO - 批量处理 - 图像存在问题: 1-1-4_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_contrast
+2025-06-26 17:54:37,063 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed.jpg
+2025-06-26 17:54:37,064 - INFO - 批量处理 - 图像存在问题: black.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,111 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed.jpg
+2025-06-26 17:54:37,112 - INFO - 批量处理 - 图像存在问题: black_border.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,172 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed.jpg
+2025-06-26 17:54:37,173 - INFO - 批量处理 - 图像存在问题: black_border_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,233 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,233 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,288 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,290 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,346 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,346 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,408 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_border_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,408 - INFO - 批量处理 - 图像存在问题: black_border_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,428 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed.jpg
+2025-06-26 17:54:37,429 - INFO - 批量处理 - 图像存在问题: black_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,455 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,456 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed.jpg, 问题类型: black_borders, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,472 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,472 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,490 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,490 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,506 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\black_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,507 - INFO - 批量处理 - 图像存在问题: black_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,549 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed.jpg
+2025-06-26 17:54:37,550 - INFO - 批量处理 - 图像存在问题: low_contrast.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,603 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed.jpg
+2025-06-26 17:54:37,613 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,725 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,725 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,828 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,829 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:37,949 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:37,950 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:54:38,111 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,112 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:54:38,376 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\low_contrast_fixed_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,377 - INFO - 批量处理 - 图像存在问题: low_contrast_fixed_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:54:38,444 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed.jpg
+2025-06-26 17:54:38,445 - INFO - 批量处理 - 图像存在问题: normal_text.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,524 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed.jpg
+2025-06-26 17:54:38,526 - INFO - 批量处理 - 图像存在问题: normal_text_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,592 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,593 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,661 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,661 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,728 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,728 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,802 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\normal_text_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:38,804 - INFO - 批量处理 - 图像存在问题: normal_text_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:38,919 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed.jpg
+2025-06-26 17:54:38,920 - INFO - 批量处理 - 图像存在问题: skewed.jpg, 问题类型: skew, low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,022 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed.jpg
+2025-06-26 17:54:39,022 - INFO - 批量处理 - 图像存在问题: skewed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,114 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,115 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,196 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,197 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,280 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,282 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,377 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,377 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,486 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\skewed_fixed_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,487 - INFO - 批量处理 - 图像存在问题: skewed_fixed_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast
+2025-06-26 17:54:39,546 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed.jpg
+2025-06-26 17:54:39,547 - INFO - 批量处理 - 图像存在问题: white.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,609 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed.jpg
+2025-06-26 17:54:39,609 - INFO - 批量处理 - 图像存在问题: white_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,659 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,659 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,712 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,712 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,759 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,760 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:39,821 - INFO - 批量处理 - 保存修复图像: C:/Users/franc/Projects/ArchClean/test_images\white_fixed_fixed_fixed_fixed_fixed_fixed.jpg
+2025-06-26 17:54:39,821 - INFO - 批量处理 - 图像存在问题: white_fixed_fixed_fixed_fixed_fixed.jpg, 问题类型: low_resolution, low_contrast, low_sharpness
+2025-06-26 17:54:40,151 - INFO - 批量处理完成 - 总计: 80, 成功: 80, 失败: 0, 有问题: 68, 已修复: 68
+2025-06-26 18:00:56,581 - INFO - 打开OCR文字识别对话框
+2025-06-26 18:00:56,581 - INFO - 打开OCR文字识别对话框
+2025-06-26 18:09:31,911 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-2_fixed_fixed_fixed.jpg
+2025-06-26 18:09:42,367 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 手写体优化, 模式: 手写体模式
+2025-06-26 18:09:44,386 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:09:47,192 - ERROR - OCR识别错误: (1, 'Error opening data file "C:\\Program Files\\Tesseract-OCR\\tessdata"/chi_sim.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory. Failed loading language \'chi_sim\' Tesseract couldn\'t load any languages! Could not initialize tesseract.')
+2025-06-26 18:09:51,032 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 手写体模式
+2025-06-26 18:09:51,305 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:09:54,058 - ERROR - OCR识别错误: (1, 'Error opening data file "C:\\Program Files\\Tesseract-OCR\\tessdata"/chi_sim.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory. Failed loading language \'chi_sim\' Tesseract couldn\'t load any languages! Could not initialize tesseract.')
+2025-06-26 18:10:12,745 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-2.jpg
+2025-06-26 18:10:20,641 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:10:20,932 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:10:24,418 - INFO - OCR识别完成，识别文本长度: 932
+2025-06-26 18:10:39,381 - INFO - 选择OCR图像文件: C:/Users/franc/Projects/ArchClean/test_images/1-1-3.jpg
+2025-06-26 18:10:41,513 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:10:41,796 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:10:45,588 - INFO - OCR识别完成，识别文本长度: 393
+2025-06-26 18:11:00,851 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:11:01,205 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:11:05,955 - INFO - OCR识别完成，识别文本长度: 393
+2025-06-26 18:11:46,686 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-12 231612.png
+2025-06-26 18:11:48,258 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:11:48,601 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:11:49,562 - INFO - OCR识别完成，识别文本长度: 289
+2025-06-26 18:12:14,597 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-05-13 180904.png
+2025-06-26 18:12:15,931 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:12:16,372 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:12:17,914 - INFO - OCR识别完成，识别文本长度: 799
+2025-06-26 18:12:23,718 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:12:23,975 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:12:25,446 - INFO - OCR识别完成，识别文本长度: 799
+2025-06-26 18:12:35,805 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 201944.png
+2025-06-26 18:12:37,512 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:12:37,829 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:12:38,583 - INFO - OCR识别完成，识别文本长度: 26
+2025-06-26 18:12:54,325 - INFO - 选择OCR图像文件: C:/Users/franc/Pictures/Screenshots/屏幕截图 2025-06-20 201457.png
+2025-06-26 18:12:55,627 - INFO - 开始OCR识别，语言: 中文简体, 预处理: 无, 模式: 精确模式
+2025-06-26 18:12:56,009 - INFO - OCR识别完成，识别文本长度: 124
+2025-06-26 18:12:57,447 - INFO - OCR识别完成，识别文本长度: 167

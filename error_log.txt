@@ -1,0 +1,10 @@
+发生错误: 'MainWindow' object has no attribute 'show_ocr_dialog'
+
+Traceback (most recent call last):
+  File "C:\Users\franc\Projects\ArchClean\archclean\gui\main_window.py", line 3358, in <module>
+    window = MainWindow()
+  File "C:\Users\franc\Projects\ArchClean\archclean\gui\main_window.py", line 1367, in __init__
+    self.setup_connections()
+  File "C:\Users\franc\Projects\ArchClean\archclean\gui\main_window.py", line 2644, in setup_connections
+    self.ocr_action.triggered.connect(self.show_ocr_dialog)
+AttributeError: 'MainWindow' object has no attribute 'show_ocr_dialog'
